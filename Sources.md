@@ -25,6 +25,7 @@
 - Bitcoin
 - Ethereum
 - Altcoins
+- [CNN API Crypto Markets](https://production.dataviz.cnn.io/markets/crypto/summary/NCI-NAS,BTCUSD-BITS,ETHUSD-BITS,LTCUSD-BITS,XRPUSD-BITS)
 
 ## Raw Materials & Precious-Metals
 - Lithium, Gas
