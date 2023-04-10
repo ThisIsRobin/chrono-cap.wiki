@@ -1,0 +1,1 @@
+[Train ML Model to predict sentiment for next market day](https://machinelearningmastery.com/using-cnn-for-financial-time-series-prediction/)
