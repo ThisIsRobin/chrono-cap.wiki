@@ -1,7 +1,11 @@
 Stock Market
+Markets
 - S&P500
 - Hanseng
 - Eurostox600
+Indicators
+- Vix Volatility Index
+- [https://edition.cnn.com/markets/fear-and-greed](Fear & Greed Index)
 
 Bond Market
 - Gvmt Bonds
