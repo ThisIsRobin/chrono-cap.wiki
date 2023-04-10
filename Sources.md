@@ -1,9 +1,10 @@
 ## Stock Market
 ### Markets
-- S&P500
-- Hanseng
-- Eurostox600
-- [CNN API Sample Request](https://production.dataviz.cnn.io/markets/index/DJII-USA,SP500-CME,COMP-USA/2023-03-10)
+- S&P500, DowJones30, Nasdaq100, Russel2000(Smallcaps)
+- Hangseng
+- Eurostoxx600
+- [CNN API Futures](https://production.dataviz.cnn.io/markets/futures/summary/YM00-USA:D,ES00-USA:D,NQ00-USA:D)
+- [CNN API Market Overview](https://production.dataviz.cnn.io/markets/index/DJII-USA,SP500-CME,COMP-USA/2023-03-10)
 ### Indicators
 - Vix Volatility Index
 - Fear & Greed Index
