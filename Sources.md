@@ -10,6 +10,7 @@
 - [CNN API Stocks Most Actives](https://production.dataviz.cnn.io/markets/stocks/actives/5/2)
 - [CNN API Stocks Gainers](https://production.dataviz.cnn.io/markets/stocks/gainers/5/2)
 - [CNN API Stocks Decliners](https://production.dataviz.cnn.io/markets/stocks/decliners/5/2)
+- [Track new IPOs](https://freedom24.com/ipo/past)
 ### Indicators
 - Vix Volatility Index
 - [CNN Fear&Greed Website](https://edition.cnn.com/markets/fear-and-greed)
