@@ -1,4 +1,4 @@
-Stock Market
+## Stock Market
 Markets
 - S&P500
 - Hanseng
@@ -6,21 +6,22 @@ Markets
 Indicators
 - Vix Volatility Index
 - [Fear & Greed Index](https://edition.cnn.com/markets/fear-and-greed)
+- Inflation [USD](https://de.statista.com/statistik/daten/studie/191086/umfrage/monatliche-inflationsrate-in-den-usa/) [EUR](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
 
-Bond Market
+## Bond Market
 - Gvmt Bonds
 - Banking & Company Bonds
 
-Cryptocurrencies
+## Cryptocurrencies
 - Bitcoin
 - Ethereum
 - Altcoins
 
-Raw Materials & Precious-Metals
+## Raw Materials & Precious-Metals
 - Lithium, Gas
 - Gold, Silver, Copper, Palladium, Platin
 
-Physical Object Market
+## Physical Object Market
 - Watches
 - Wines
 - Collectibles (Trading Card Games, Video Games..)
