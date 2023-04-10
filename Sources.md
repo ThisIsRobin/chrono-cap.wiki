@@ -1,9 +1,6 @@
 ## Stock Market
 ### Markets
-- S&P500, DowJones30, Nasdaq100, Russel2000(Smallcaps)
-- Hangseng
-- Eurostoxx600
-- [CNN API Indices](https://production.dataviz.cnn.io/markets/index/DJII-USA,SP500-CME,COMP-USA,VIX-CBO:D,RUT-RUX,TSEC-TSE:D,SXO-TSE:D,IBOVESPA-BSP:D,SPIPSAT-SGO,IPC-MEX:D/2023-04-10)
+- [CNN API All relevant Indices](https://production.dataviz.cnn.io/markets/index/DJII-USA,SP500-CME,COMP-USA,VIX-CBO:D,RUT-RUX,TSEC-TSE:D,SXO-TSE:D,IBOVESPA-BSP:D,SPIPSAT-SGO,IPC-MEX:D,CSI300-SHG:D,SHANG-SHG:D,SZCP-SHE,HSI-HKX:D,NIK-NKX:D,KOSPI-KRX:D,SENSEX-BOM:D,TWI-TAI:D,XJO-ASX:D,SXXP-STX:D,SX5P-STX:D,MCX.GBP-FTX,UKX.GBP-FTX,DAX-XEX:D,PXL-ENX,SMI-SWX:D,FTSEMIB.EUR-FTX/2023-04-10)
 - [CNN API Indices Futures](https://production.dataviz.cnn.io/markets/futures/summary/YM00-USA:D,ES00-USA:D,NQ00-USA:D)
 - [CNN API Stocks Most Actives](https://production.dataviz.cnn.io/markets/stocks/actives/5/2)
 - [CNN API Stocks Gainers](https://production.dataviz.cnn.io/markets/stocks/gainers/5/2)
