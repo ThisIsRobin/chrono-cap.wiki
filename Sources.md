@@ -5,10 +5,14 @@
 - Eurostoxx600
 - [CNN API Futures](https://production.dataviz.cnn.io/markets/futures/summary/YM00-USA:D,ES00-USA:D,NQ00-USA:D)
 - [CNN API Market Overview](https://production.dataviz.cnn.io/markets/index/DJII-USA,SP500-CME,COMP-USA/2023-03-10)
+- [CNN API Market Gainers](https://production.dataviz.cnn.io/markets/stocks/gainers/10/2)
+- [CNN API Market Decliners](https://production.dataviz.cnn.io/markets/stocks/decliners/10/2)
 ### Indicators
 - Vix Volatility Index
 - Fear & Greed Index
-- [CNN F&G Website](https://edition.cnn.com/markets/fear-and-greed) - [CNN API Data](https://production.dataviz.cnn.io/index/fearandgreed/graphdata)
+- [CNN F&G Website](https://edition.cnn.com/markets/fear-and-greed)
+- [CNN API Current F&G](https://production.dataviz.cnn.io/index/fearandgreed/current)
+- [CNN API Full F&G Data](https://production.dataviz.cnn.io/index/fearandgreed/graphdata)
 - Inflation
 - [USD Inflation Statista](https://de.statista.com/statistik/daten/studie/191086/umfrage/monatliche-inflationsrate-in-den-usa/) - [EUR Inflation Statista](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
 
