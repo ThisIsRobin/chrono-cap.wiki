@@ -5,7 +5,7 @@ Markets
 - Eurostox600
 Indicators
 - Vix Volatility Index
-- [https://edition.cnn.com/markets/fear-and-greed](Fear & Greed Index)
+- [Fear & Greed Index](https://edition.cnn.com/markets/fear-and-greed)
 
 Bond Market
 - Gvmt Bonds
