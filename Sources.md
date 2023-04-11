@@ -24,8 +24,8 @@
 - [EUR Inflation Statista](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
 
 ## Bond Market
-- Gvmt Bonds
-- Banking & Company Bonds
+- [Leitzins EZB Statista](https://de.statista.com/statistik/daten/studie/201216/umfrage/ezb-zinssatz-fuer-das-hauptrefinanzierungsgeschaeft-seit-1999/)
+- [Leitzins FED Statista](https://de.statista.com/statistik/daten/studie/419455/umfrage/leitzins-der-zentralbank-der-usa/)
 - [CNN API Treasury Rates](https://production.dataviz.cnn.io/markets/rates/summary/US03M-TU1,US02YY-TU1,US05YY-TU1,US10YY-TU1,US30YY-TU1)
 
 ## Fiat Currencies
