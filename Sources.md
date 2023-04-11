@@ -11,6 +11,10 @@
 - [CNN API Stocks Gainers](https://production.dataviz.cnn.io/markets/stocks/gainers/5/2)
 - [CNN API Stocks Decliners](https://production.dataviz.cnn.io/markets/stocks/decliners/5/2)
 - [Track new IPOs](https://freedom24.com/ipo/past)
+### Hedge Funds
+- [Most Owned Stocks by HFs](https://hedgefollow.com/stocks)
+- [Most Bought Stocks by HFs](https://hedgefollow.com/Largest-Hedge-Fund-Buys.php)
+- [Most Sold Stocks by HFs](https://hedgefollow.com/Largest-Hedge-Fund-Sells.php)
 ### Indicators
 - Vix Volatility Index
 - [CNN Fear&Greed Website](https://edition.cnn.com/markets/fear-and-greed)
