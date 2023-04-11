@@ -25,6 +25,7 @@
 ## Bond Market
 - Gvmt Bonds
 - Banking & Company Bonds
+- [CNN API Treasury Rates](https://production.dataviz.cnn.io/markets/rates/summary/US03M-TU1,US02YY-TU1,US05YY-TU1,US10YY-TU1,US30YY-TU1)
 
 ## Fiat Currencies
 - [CNN API Currency Markets](https://production.dataviz.cnn.io/markets/currency/summary)
@@ -32,9 +33,8 @@
 ## Cryptocurrencies
 - [CNN API Crypto Markets](https://production.dataviz.cnn.io/markets/crypto/summary/NCI-NAS,BTCUSD-BITS,ETHUSD-BITS,LTCUSD-BITS,XRPUSD-BITS)
 
-## Raw Materials & Precious-Metals
-- Lithium, Gas
-- Gold, Silver, Copper, Palladium, Platin
+## Commodities
+- [CNN API Main Commodities](https://production.dataviz.cnn.io/markets/commodities/summary/CL00-USA:D,BZC00-USA:D,NG00-USA:D,GC00-USA:D,C00-USA:D)
 
 ## Physical Object Market
 - Watches
