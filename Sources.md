@@ -19,6 +19,7 @@
 - [CNN Fear&Greed Website](https://edition.cnn.com/markets/fear-and-greed)
 - [CNN API Current F&G](https://production.dataviz.cnn.io/index/fearandgreed/current)
 - [CNN API Full F&G Data](https://production.dataviz.cnn.io/index/fearandgreed/graphdata)
+- [CNN API Daily Market Events](https://production.dataviz.cnn.io/markets/events/economic/2023-04-11/2023-04-11/1)
 - [USD Inflation Statista](https://de.statista.com/statistik/daten/studie/191086/umfrage/monatliche-inflationsrate-in-den-usa/)
 - [EUR Inflation Statista](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
 
