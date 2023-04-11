@@ -26,6 +26,9 @@
 - Gvmt Bonds
 - Banking & Company Bonds
 
+## Fiat Currencies
+- [CNN API Currency Markets](https://production.dataviz.cnn.io/markets/currency/summary)
+
 ## Cryptocurrencies
 - [CNN API Crypto Markets](https://production.dataviz.cnn.io/markets/crypto/summary/NCI-NAS,BTCUSD-BITS,ETHUSD-BITS,LTCUSD-BITS,XRPUSD-BITS)
 
