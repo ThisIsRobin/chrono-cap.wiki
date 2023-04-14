@@ -38,6 +38,7 @@
 - [CNN API Main Commodities](https://production.dataviz.cnn.io/markets/commodities/summary/CL00-USA:D,BZC00-USA:D,NG00-USA:D,GC00-USA:D,C00-USA:D)
 
 ## Physical Object Market
+- Daily goods like water price index, bigmac index or similar
 - Watches
 - Wines
 - Collectibles (Trading Card Games, Video Games..)
