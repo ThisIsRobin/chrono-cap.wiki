@@ -10,5 +10,8 @@ ChronoCap is envisioned as a web-based solution consuming several third party se
 ### Information Enrichment
 Additionally - based on the available information at runtime - specifically pre-trained ai models as well as static algorithms will be consumed as a secondary service layer optionally to provide investment ideas for ChronoCap endusers.
 
+## Name by ChatGPT 🥇 
+![Bildschirmfoto 2023-04-10 um 16 23 05](https://user-images.githubusercontent.com/7225881/231913923-4622c1fc-cf2d-4ebe-a603-c3017f248845.jpeg)
+
 ## Disclaimer
 As of now this product is fully open source and provided as-is. It is not meant to be used commercially or productively in any way. Instead it is provided for educational purposes only.
