@@ -1,1 +1,0 @@
-[Article on Jim Simons Quant Strategies with Renaisance Tech](https://www.quantifiedstrategies.com/how-jim-simons-made-66-a-year-by-using-quant-strategies/)
