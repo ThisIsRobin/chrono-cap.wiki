@@ -15,6 +15,7 @@
 - [Most Owned Stocks by HFs](https://hedgefollow.com/stocks)
 - [Most Bought Stocks by HFs](https://hedgefollow.com/Largest-Hedge-Fund-Buys.php)
 - [Most Sold Stocks by HFs](https://hedgefollow.com/Largest-Hedge-Fund-Sells.php)
+- [HFs 13F Filings(Dataroma)](https://www.dataroma.com/m/managers.php)
 ### Indicators
 - [CNN Fear&Greed Website](https://edition.cnn.com/markets/fear-and-greed)
 - [CNN API Current F&G](https://production.dataviz.cnn.io/index/fearandgreed/current)
