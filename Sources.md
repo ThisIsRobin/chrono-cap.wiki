@@ -34,6 +34,7 @@
 
 ## Cryptocurrencies
 - [API Crypto Markets (CNN)](https://production.dataviz.cnn.io/markets/crypto/summary/NCI-NAS,BTCUSD-BITS,ETHUSD-BITS,LTCUSD-BITS,XRPUSD-BITS)
+- [Yearly Crypto Adoption Index](https://blog.chainalysis.com/reports/2022-global-crypto-adoption-index/)
 
 ## Commodities
 - [API Main Commodities (CNN)](https://production.dataviz.cnn.io/markets/commodities/summary/CL00-USA:D,BZC00-USA:D,NG00-USA:D,GC00-USA:D,C00-USA:D)
