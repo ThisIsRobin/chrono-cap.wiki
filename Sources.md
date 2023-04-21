@@ -47,3 +47,8 @@
 - Collectibles (Trading Card Games, Video Games..)
 
 ## Real-Estate Market
+
+# Static Reports
+
+- [Knight Frank Wealth Report](https://content.knightfrank.com/resources/knightfrank.com//wealthreport/the-wealth-report-summary.pdf)
+- [ARK Big Ideas](https://ark-invest.com/big-ideas-2023/)
