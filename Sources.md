@@ -1,3 +1,4 @@
+# Dynamic Sources
 ## Stock Market
 ### Indices
 - [CNN API All relevant Indices](https://production.dataviz.cnn.io/markets/index/DJII-USA,SP500-CME,COMP-USA,VIX-CBO:D,RUT-RUX,TSEC-TSE:D,SXO-TSE:D,IBOVESPA-BSP:D,SPIPSAT-SGO,IPC-MEX:D,CSI300-SHG:D,SHANG-SHG:D,SZCP-SHE,HSI-HKX:D,NIK-NKX:D,KOSPI-KRX:D,SENSEX-BOM:D,TWI-TAI:D,XJO-ASX:D,SXXP-STX:D,SX5P-STX:D,MCX.GBP-FTX,UKX.GBP-FTX,DAX-XEX:D,PXL-ENX,SMI-SWX:D,FTSEMIB.EUR-FTX/2023-04-10)
@@ -49,6 +50,5 @@
 ## Real-Estate Market
 
 # Static Reports
-
 - [Knight Frank Wealth Report](https://content.knightfrank.com/resources/knightfrank.com//wealthreport/the-wealth-report-summary.pdf)
 - [ARK Big Ideas](https://ark-invest.com/big-ideas-2023/)
