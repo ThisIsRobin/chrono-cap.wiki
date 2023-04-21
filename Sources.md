@@ -24,7 +24,7 @@
 - [Daily Market Events (CNN API)](https://production.dataviz.cnn.io/markets/events/economic/2023-04-11/2023-04-11/1)
 - [USD Inflation (Statista)](https://de.statista.com/statistik/daten/studie/191086/umfrage/monatliche-inflationsrate-in-den-usa/)
 - [EUR Inflation (Statista)](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
-- Fedwatch Tool (Leitzins)
+- [Fedwatch Tool (CME Group)](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html)
 
 ## Bond Market
 - [Leitzins EZB (Statista)](https://de.statista.com/statistik/daten/studie/201216/umfrage/ezb-zinssatz-fuer-das-hauptrefinanzierungsgeschaeft-seit-1999/)
