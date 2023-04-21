@@ -51,4 +51,5 @@
 
 # Static Reports
 - [Knight Frank Wealth Report](https://content.knightfrank.com/resources/knightfrank.com//wealthreport/the-wealth-report-summary.pdf)
+- [Knight Frank Luxury Investment Index](https://www.artmarketresearch.com/knight_frank_luxury_index/)
 - [ARK Big Ideas](https://ark-invest.com/big-ideas-2023/)
