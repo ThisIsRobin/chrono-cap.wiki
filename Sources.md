@@ -22,7 +22,7 @@
 - [USD Inflation (Trading Economics)](https://tradingeconomics.com/united-states/inflation-cpi)
 - <img src="https://d3fy651gv2fhd3.cloudfront.net/charts/united-states-inflation-cpi@2x.png?s=cpi+yoy&v=202304121239V20230410&d1=20200201" alt="USD Inflation(Trading Economics API)" width="400" height="200" />
 - [Europe Inflation (Statista)](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
-- [Germany Inflation (Trading Economics)](https://tradingeconomics.com/united-states/inflation-cpi)
+- [Germany Inflation (Trading Economics)](https://tradingeconomics.com/germany/inflation-cpi)
 - <img src="https://d3fy651gv2fhd3.cloudfront.net/charts/germany-inflation-cpi@2x.png?s=grbc20yy&v=202304131626V20230410&d1=20200201" alt="Germany Inflation(Trading Economics API)" width="400" height="200" />
 
 
