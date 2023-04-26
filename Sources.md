@@ -17,13 +17,20 @@
 - [Most Bought Stocks (Hedgefollow)](https://hedgefollow.com/Largest-Hedge-Fund-Buys.php)
 - [Most Sold Stocks (Hedgefollow)](https://hedgefollow.com/Largest-Hedge-Fund-Sells.php)
 - [HFs 13F Filings (Dataroma)](https://www.dataroma.com/m/managers.php)
-### Indicators
+### Inflation Indicators
+- [USD Inflation (Statista)](https://de.statista.com/statistik/daten/studie/191086/umfrage/monatliche-inflationsrate-in-den-usa/)
+- [USD Inflation (Trading Economics)](https://tradingeconomics.com/united-states/inflation-cpi)
+- <img src="https://d3fy651gv2fhd3.cloudfront.net/charts/united-states-inflation-cpi@2x.png?s=cpi+yoy&v=202304121239V20230410&d1=20200201" alt="USD Inflation(Trading Economics API)" width="400" height="200" />
+- [Europe Inflation (Statista)](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
+- [Germany Inflation (Trading Economics)](https://tradingeconomics.com/united-states/inflation-cpi)
+- <img src="https://d3fy651gv2fhd3.cloudfront.net/charts/germany-inflation-cpi@2x.png?s=grbc20yy&v=202304131626V20230410&d1=20200201" alt="Germany Inflation(Trading Economics API)" width="400" height="200" />
+
+
+### Other Indicators
 - [Fear&Greed Website (CNN)](https://edition.cnn.com/markets/fear-and-greed)
 - [Current F&G (CNN API)](https://production.dataviz.cnn.io/index/fearandgreed/current)
 - [Full F&G Data (CNN API)](https://production.dataviz.cnn.io/index/fearandgreed/graphdata)
 - [Daily Market Events (CNN API)](https://production.dataviz.cnn.io/markets/events/economic/2023-04-11/2023-04-11/1)
-- [USD Inflation (Statista)](https://de.statista.com/statistik/daten/studie/191086/umfrage/monatliche-inflationsrate-in-den-usa/)
-- [EUR Inflation (Statista)](https://de.statista.com/statistik/daten/studie/72328/umfrage/entwicklung-der-jaehrlichen-inflationsrate-in-der-eurozone/)
 - [Fedwatch Tool (CME Group)](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html)
 
 ## Bond Market
