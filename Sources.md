@@ -9,6 +9,7 @@
 - [CNN API ETFS Decliners (CNN API)](https://production.dataviz.cnn.io/markets/etfs/decliners/10/0/1)
 ### Stocks
 - [Stocks Most Actives (CNN API)](https://production.dataviz.cnn.io/markets/stocks/actives/5/2)
+- [Stocks Most Actives Nasdaq (Nasdaq Website)](https://www.nasdaq.com/market-activity/most-active)
 - [Stocks Gainers (CNN API)](https://production.dataviz.cnn.io/markets/stocks/gainers/5/2)
 - [Stocks Decliners (CNN API)](https://production.dataviz.cnn.io/markets/stocks/decliners/5/2)
 - [Track new IPOs (Stockanalysis)](https://stockanalysis.com/ipos/)
