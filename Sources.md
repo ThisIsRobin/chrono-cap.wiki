@@ -33,6 +33,7 @@
 - [Full F&G Data (CNN API)](https://production.dataviz.cnn.io/index/fearandgreed/graphdata)
 - [Daily Market Events (CNN API)](https://production.dataviz.cnn.io/markets/events/economic/2023-04-11/2023-04-11/1)
 - [Fedwatch Tool (CME Group)](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html)
+- [Economic Events Calendar](https://www.investing.com/economic-calendar/)
 
 ## Bond Market
 - [Leitzins EZB (Statista)](https://de.statista.com/statistik/daten/studie/201216/umfrage/ezb-zinssatz-fuer-das-hauptrefinanzierungsgeschaeft-seit-1999/)
